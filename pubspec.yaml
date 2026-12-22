@@ -182,13 +182,15 @@ dependency_overrides:
       path: libs/android/media_kit_libs_android_video
   media_kit_libs_ios_video:
     git:
-      url: https://github.com/DonutWare/media-kit.git
-      ref: main
+      # TrueHD decoding (DonutWare/media-kit#2); back to DonutWare main once merged.
+      url: https://github.com/calibrae/media-kit.git
+      ref: fix/darwin-libmpv-full-flavor
       path: libs/ios/media_kit_libs_ios_video
   media_kit_libs_macos_video:
     git:
-      url: https://github.com/DonutWare/media-kit.git
-      ref: main
+      # TrueHD decoding (DonutWare/media-kit#2); back to DonutWare main once merged.
+      url: https://github.com/calibrae/media-kit.git
+      ref: fix/darwin-libmpv-full-flavor
       path: libs/macos/media_kit_libs_macos_video
   media_kit_libs_windows_video:
     git:

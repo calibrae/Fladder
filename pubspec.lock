@@ -1371,9 +1371,9 @@ packages:
     dependency: "direct overridden"
     description:
       path: "libs/ios/media_kit_libs_ios_video"
-      ref: main
-      resolved-ref: "05033ed3c7c538b58dfbbd4c29d6dc0479ce7dec"
-      url: "https://github.com/DonutWare/media-kit.git"
+      ref: "fix/darwin-libmpv-full-flavor"
+      resolved-ref: d87efb7d507ef3bc6b0dd86e36d5934e3d477c8d
+      url: "https://github.com/calibrae/media-kit.git"
     source: git
     version: "1.1.5"
   media_kit_libs_linux:
@@ -1389,9 +1389,9 @@ packages:
     dependency: "direct overridden"
     description:
       path: "libs/macos/media_kit_libs_macos_video"
-      ref: main
-      resolved-ref: "05033ed3c7c538b58dfbbd4c29d6dc0479ce7dec"
-      url: "https://github.com/DonutWare/media-kit.git"
+      ref: "fix/darwin-libmpv-full-flavor"
+      resolved-ref: d87efb7d507ef3bc6b0dd86e36d5934e3d477c8d
+      url: "https://github.com/calibrae/media-kit.git"
     source: git
     version: "1.1.5"
   media_kit_libs_video:
